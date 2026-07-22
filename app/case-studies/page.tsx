@@ -14,7 +14,7 @@ export default function CaseStudiesPage() {
       <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[500px] bg-brand-red/[0.03] rounded-full blur-[150px] pointer-events-none z-0" />
 
       {/* Hero Section */}
-      <section className="relative z-10 pt-16 md:pt-24 pb-16 md:pb-24">
+      <section className="relative z-10 pt-12 md:pt-24 pb-16 md:pb-24">
         <div className="container mx-auto px-6 lg:px-20">
           <div className="max-w-5xl">
             <FadeUp>
@@ -53,7 +53,7 @@ export default function CaseStudiesPage() {
       </section>
 
       {/* Case Studies Grid */}
-      <section className="relative z-10 py-16 md:py-24">
+      <section className="relative z-10 py-12 md:py-24">
         <div className="container mx-auto px-6 lg:px-20">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
             {caseStudies.map((study, index) => (

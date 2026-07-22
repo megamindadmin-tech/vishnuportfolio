@@ -27,7 +27,7 @@ const values = [
 
 export default function BrandValues() {
   return (
-    <section className="bg-brand-black py-16 md:py-22  relative overflow-hidden">
+    <section className="bg-brand-black py-12 md:py-22  relative overflow-hidden">
       
       {/* Decorative subtle floating grid lines behind cards */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.01)_1px,transparent_1px)] bg-[size:40px] pointer-events-none" />
