@@ -80,7 +80,6 @@ export default function ContactForm() {
             id="name"
             required
             type="text"
-            placeholder="Vishnu Pradeep"
             className="w-full bg-brand-black border border-brand-white/10 py-3.5 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200"
             value={formState.name}
             onChange={(e) => setFormState({ ...formState, name: e.target.value })}
@@ -97,7 +96,6 @@ export default function ContactForm() {
               id="email"
               required
               type="email"
-              placeholder="founder@company.com"
               className="w-full bg-brand-black border border-brand-white/10 py-3.5 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200"
               value={formState.email}
               onChange={(e) => setFormState({ ...formState, email: e.target.value })}
@@ -112,7 +110,6 @@ export default function ContactForm() {
               id="company"
               required
               type="text"
-              placeholder="Acme Corp"
               className="w-full bg-brand-black border border-brand-white/10 py-3.5 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200"
               value={formState.company}
               onChange={(e) => setFormState({ ...formState, company: e.target.value })}
@@ -153,7 +150,6 @@ export default function ContactForm() {
             id="message"
             required
             rows={5}
-            placeholder="Tell me about your brand, current roadblocks, and what outcome you are looking to achieve."
             className="w-full bg-brand-black border border-brand-white/10 py-3.5 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200 resize-none"
             value={formState.message}
             onChange={(e) => setFormState({ ...formState, message: e.target.value })}

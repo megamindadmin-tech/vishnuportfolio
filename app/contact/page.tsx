@@ -64,7 +64,7 @@ export default function ContactPage() {
                     href="mailto:vishnu@vishnupradeep.in"
                     className="font-body font-medium text-brand-white hover:text-brand-red transition-colors duration-200 text-[15px]"
                   >
-                    vishnu@vishnupradeep.in
+                    vishnu@megamind.studio
                   </a>
                 </div>
                 <div>
