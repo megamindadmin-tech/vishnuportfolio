@@ -17,7 +17,7 @@ export default function Home() {
       <ServicesPreview />
       <Rebuild />
       {/* <CaseStudies /> */}
-      <FeaturedWork />
+      {/* <FeaturedWork /> */}
       <SpeakingTeaser />
       <CTABanner />
     </>

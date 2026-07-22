@@ -28,9 +28,9 @@ export default function NewHero() {
             <Button href="/contact" variant="primary" className="font-semibold text-[15px] px-8 py-3.5 w-full sm:w-auto">
               Work With Me
             </Button>
-            <Button href="/portfolio" variant="secondary" className="font-semibold text-[15px] px-8 py-3.5 w-full sm:w-auto">
+            {/* <Button href="/portfolio" variant="secondary" className="font-semibold text-[15px] px-8 py-3.5 w-full sm:w-auto">
               See My Work
-            </Button>
+            </Button> */}
           </div>
         </div>
 
@@ -53,9 +53,9 @@ export default function NewHero() {
               <Button href="/contact" variant="primary" className="font-semibold text-[14px] px-6 py-3 w-[90%] sm:w-auto shadow-[0_4px_20px_rgba(225,49,49,0.25)]">
                 Work With Me
               </Button>
-              <Button href="/portfolio" variant="secondary" className="font-semibold text-[14px] px-6 py-3 w-[90%] sm:w-auto backdrop-blur-md bg-brand-black/20">
+              {/* <Button href="/portfolio" variant="secondary" className="font-semibold text-[14px] px-6 py-3 w-[90%] sm:w-auto backdrop-blur-md bg-brand-black/20">
                 See My Work
-              </Button>
+              </Button> */}
             </div>
           </div>
         </div>

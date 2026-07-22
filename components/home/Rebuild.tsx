@@ -131,13 +131,13 @@ export default function Rebuild() {
         </div>
 
         {/* Row 3: CTA Button */}
-        <div className="mt-16 text-center">
+        {/* <div className="mt-16 text-center">
           <FadeUp delay={0.6}>
             <a target="_blank" href="https://brand-audit-ten.vercel.app/"  className="border border-brand-white/30 text-brand-white hover:bg-brand-white hover:text-brand-black px-10 py-4 transition-all duration-200"  >
               Audit Your Brand
             </a>
           </FadeUp>
-        </div>
+        </div> */}
 
       </div>
     </section>

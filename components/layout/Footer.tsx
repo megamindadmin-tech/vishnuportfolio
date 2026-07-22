@@ -27,10 +27,10 @@ export default function Footer() {
             <div className="md:col-span-4 flex flex-col items-start text-left">
               <h4 className="font-mono text-brand-white text-[11px] tracking-[0.2em] uppercase mb-6 border-b border-brand-red/30 pb-3 inline-block">Explore</h4>
               <div className="flex flex-col gap-4">
-                <Link href="/portfolio" className="group font-body text-brand-white/60 text-[15px] hover:text-brand-white hover:translate-x-1 transition-all duration-300 flex items-center gap-3">
-                  {/* <span className="w-1.5 h-1.5 rounded-full bg-brand-white/10 group-hover:bg-brand-red transition-colors duration-300" /> */}
+                {/* <Link href="/portfolio" className="group font-body text-brand-white/60 text-[15px] hover:text-brand-white hover:translate-x-1 transition-all duration-300 flex items-center gap-3">
+                  // <span className="w-1.5 h-1.5 rounded-full bg-brand-white/10 group-hover:bg-brand-red transition-colors duration-300" /> 
                   Portfolio
-                </Link>
+                </Link> */}
                 <Link href="/contact" className="group font-body text-brand-white/60 text-[15px] hover:text-brand-white hover:translate-x-1 transition-all duration-300 flex items-center gap-3">
                   {/* <span className="w-1.5 h-1.5 rounded-full bg-brand-white/10 group-hover:bg-brand-red transition-colors duration-300" /> */}
                   Contact
@@ -42,7 +42,7 @@ export default function Footer() {
             <div className="md:col-span-3 flex flex-col items-start text-left">
               <h4 className="font-mono text-brand-white text-[11px] tracking-[0.2em] uppercase mb-6 border-b border-brand-red/30 pb-3 inline-block">Connect</h4>
               <div className="flex gap-4">
-                <Link href="https://www.instagram.com/flavoursof.vishnu" className="w-11 h-11 rounded-full bg-brand-white/[0.03] border border-brand-white/[0.06] flex items-center justify-center text-brand-white/60 hover:text-brand-white hover:bg-brand-red hover:border-brand-red transition-all duration-300 shadow-[0_0_15px_rgba(0,0,0,0.5)] group" aria-label="Instagram">
+                <Link target="_blank" href="https://www.instagram.com/vishnupradeep.in " className="w-11 h-11 rounded-full bg-brand-white/[0.03] border border-brand-white/[0.06] flex items-center justify-center text-brand-white/60 hover:text-brand-white hover:bg-brand-red hover:border-brand-red transition-all duration-300 shadow-[0_0_15px_rgba(0,0,0,0.5)] group" aria-label="Instagram">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="18"
@@ -60,7 +60,7 @@ export default function Footer() {
                     <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
                   </svg>
                 </Link>
-                <Link href="https://www.linkedin.com/in/vishnu-pradeep93/" className="w-11 h-11 rounded-full bg-brand-white/[0.03] border border-brand-white/[0.06] flex items-center justify-center text-brand-white/60 hover:text-brand-white hover:bg-brand-red hover:border-brand-red transition-all duration-300 shadow-[0_0_15px_rgba(0,0,0,0.5)] group" aria-label="LinkedIn">
+                <Link target="_blank" href="https://www.linkedin.com/in/vishnu-pradeep93/" className="w-11 h-11 rounded-full bg-brand-white/[0.03] border border-brand-white/[0.06] flex items-center justify-center text-brand-white/60 hover:text-brand-white hover:bg-brand-red hover:border-brand-red transition-all duration-300 shadow-[0_0_15px_rgba(0,0,0,0.5)] group" aria-label="LinkedIn">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="18"
