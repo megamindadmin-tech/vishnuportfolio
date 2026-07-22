@@ -69,7 +69,7 @@ export default function Rebuild() {
         </div>
 
         {/* Row 2: Process Steps (Horizontal 3-Column Grid) */}
-        <div className="border-t border-brand-white/[0.06] pt-16">
+        <div className="border-t border-brand-white/[0.06] pt-12">
           <FadeUp delay={0.25}>
             <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-10">
               <h3 className="font-mono text-brand-white/40 text-[12px] tracking-[0.25em] uppercase">The Rebuild Roadmap</h3>

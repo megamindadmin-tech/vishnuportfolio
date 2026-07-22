@@ -4,7 +4,7 @@ import SectionHeader from "../ui/SectionHeader";
 
 export default function About() {
   return (
-    <section className="bg-brand-black container mx-auto py-16 md:py-22 px-6 lg:px-20 relative overflow-hidden group">
+    <section className="bg-brand-black container mx-auto py-12 md:py-22 px-6 lg:px-20 relative overflow-hidden group">
       {/* Premium Ambient Glows */}
       {/* <div className="absolute top-[20%] left-[-10%] w-[50vw] h-[50vw] bg-brand-red/5 rounded-full blur-[150px] pointer-events-none transition-transform duration-1000 group-hover:scale-110" /> */}
       {/* <div className="absolute bottom-[-10%] right-[-5%] w-[40vw] h-[40vw] bg-brand-white/[0.03] rounded-full blur-[120px] pointer-events-none transition-transform duration-1000 group-hover:scale-105" /> */}
@@ -48,10 +48,10 @@ export default function About() {
           </div>
 
           {/* Right Column: Premium Interactive Bento Layout */}
-          <div className="lg:col-span-5 grid grid-cols-2 gap-4 h-full">
+          <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4 h-full">
             
             {/* Top Full Width Box */}
-            <FadeUp delay={0.2} className="col-span-2 group/bento cursor-default">
+            <FadeUp delay={0.2} className="col-span-1 sm:col-span-2 group/bento cursor-default">
               <div className="h-full relative p-8 md:p-10 border border-brand-white/10 bg-[#161616]/80 backdrop-blur-md overflow-hidden hover:border-brand-red/30 transition-colors duration-500">
                 <div className="absolute top-0 right-0 w-40 h-40 bg-brand-red/10 rounded-full blur-[40px] group-hover/bento:bg-brand-red/20 transition-all duration-700 ease-out translate-x-1/3 -translate-y-1/3" />
                 
@@ -65,7 +65,7 @@ export default function About() {
 
             {/* Bottom Left Box */}
             <FadeUp delay={0.3} className="col-span-1 group/bento cursor-default">
-              <div className="h-full relative p-6 md:p-8 border border-brand-white/10 bg-[#161616]/80 backdrop-blur-md overflow-hidden hover:bg-brand-white/[0.03] transition-colors duration-500 flex flex-col justify-between min-h-[220px]">
+              <div className="h-full relative p-6 md:p-8 border border-brand-white/10 bg-[#161616]/80 backdrop-blur-md overflow-hidden hover:bg-brand-white/[0.03] transition-colors duration-500 flex flex-col justify-between min-h-[180px] sm:min-h-[220px]">
                 <div className="w-12 h-12 rounded-full border border-brand-white/10 flex items-center justify-center mb-8 group-hover/bento:border-brand-white/30 transition-colors duration-500">
                   <div className="w-2 h-2 bg-brand-white rounded-full animate-pulse" />
                 </div>
@@ -80,7 +80,7 @@ export default function About() {
 
             {/* Bottom Right Box */}
             <FadeUp delay={0.4} className="col-span-1 group/bento cursor-default">
-              <div className="h-full relative p-6 md:p-8 border border-brand-white/10 bg-brand-red/[0.02] backdrop-blur-md overflow-hidden hover:border-brand-red/40 hover:bg-brand-red/[0.05] transition-colors duration-500 flex flex-col justify-between min-h-[220px]">
+              <div className="h-full relative p-6 md:p-8 border border-brand-white/10 bg-brand-red/[0.02] backdrop-blur-md overflow-hidden hover:border-brand-red/40 hover:bg-brand-red/[0.05] transition-colors duration-500 flex flex-col justify-between min-h-[180px] sm:min-h-[220px]">
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,rgba(225,49,49,0.15)_0%,transparent_70%)] opacity-0 group-hover/bento:opacity-100 transition-opacity duration-700" />
                 <div className="font-mono text-brand-red/80 text-[11px] mb-8 tracking-widest uppercase">Global Scale</div>
                 <div className="relative z-10">
