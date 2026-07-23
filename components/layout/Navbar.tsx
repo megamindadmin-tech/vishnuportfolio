@@ -20,7 +20,8 @@ export default function Navbar() {
 
   const navLinks: { name: string; href: string }[] = [
     // { name: "Portfolio", href: "/portfolio" },
-    // { name: "Case Studies", href: "/case-studies" },
+    { name: "Case Studies", href: "/case-studies" },
+    { name: "Gallery", href: "/gallery" },
   ];
 
   return (
