@@ -1,4 +1,4 @@
-export const caseStudiesData = [
+export const resourcesData = [
   {
     slug: "cost-of-consensus",
     category: "Brand Strategy",

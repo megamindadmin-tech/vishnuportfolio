@@ -3,10 +3,10 @@ import Image from "next/image";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import FadeUp from "@/components/animations/FadeUp";
 
-import { caseStudiesData as caseStudies } from "@/data/case-studies";
+import { resourcesData as resources } from "@/data/resources";
 
 
-export default function CaseStudiesPage() {
+export default function ResourcesPage() {
   return (
     <main className="bg-brand-black min-h-screen selection:bg-brand-red selection:text-brand-white pt-24 pb-32">
       
@@ -56,9 +56,9 @@ export default function CaseStudiesPage() {
       <section className="relative z-10 py-12 md:py-24">
         <div className="container mx-auto px-6 lg:px-20">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {caseStudies.map((study, index) => (
+            {resources.map((study, index) => (
               <FadeUp key={study.headline} delay={index * 0.1}>
-                <Link href={`/case-studies/${study.slug}`} className="group block h-full">
+                <Link href={`/resources/${study.slug}`} className="group block h-full">
                   <div className="h-full border border-brand-white/10 bg-brand-black/40 flex flex-col relative overflow-hidden transition-all duration-500 hover:border-brand-white/20 hover:bg-brand-white/[0.02]">
                     
                     {/* Subtle hover gradient background */}

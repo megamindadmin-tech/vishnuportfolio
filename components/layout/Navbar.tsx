@@ -18,11 +18,11 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navLinks: { name: string; href: string }[] = [
-    // { name: "Portfolio", href: "/portfolio" },
-    { name: "Case Studies", href: "/case-studies" },
-    { name: "Gallery", href: "/gallery" },
-  ];
+    const navLinks: { name: string; href: string }[] = [
+      // { name: "Portfolio", href: "/portfolio" },
+      { name: "Resources", href: "/resources" },
+      { name: "Gallery", href: "/gallery" },
+    ];
 
   return (
     <nav

@@ -27,8 +27,8 @@ export default function Footer() {
             <div className="md:col-span-4 flex flex-col items-start text-left">
               <h4 className="font-mono text-brand-white text-[11px] tracking-[0.2em] uppercase mb-6 border-b border-brand-red/30 pb-3 inline-block">Explore</h4>
               <div className="flex flex-col gap-4">
-                <Link href="/case-studies" className="group font-body text-brand-white/60 text-[15px] hover:text-brand-white hover:translate-x-1 transition-all duration-300 flex items-center gap-3">
-                  Case Studies
+                <Link href="/resources" className="group font-body text-brand-white/60 text-[15px] hover:text-brand-white hover:translate-x-1 transition-all duration-300 flex items-center gap-3">
+                  Resources
                 </Link>
                 <Link href="/gallery" className="group font-body text-brand-white/60 text-[15px] hover:text-brand-white hover:translate-x-1 transition-all duration-300 flex items-center gap-3">
                   Gallery

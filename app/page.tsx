@@ -4,8 +4,8 @@ import MyBrands from "@/components/home/MyBrands";
 import BrandValues from "@/components/home/BrandValues";
 import ServicesPreview from "@/components/home/ServicesPreview";
 import Rebuild from "@/components/home/Rebuild";
-import CaseStudies from "@/components/home/CaseStudies";
-import FeaturedWork from "@/components/home/FeaturedWork";
+// import Resources from "@/components/home/Resources";
+// import FeaturedWork from "@/components/home/FeaturedWork";
 import SpeakingTeaser from "@/components/home/SpeakingTeaser";
 import CTABanner from "@/components/ui/CTABanner";
 
@@ -18,7 +18,7 @@ export default function Home() {
       <BrandValues />
       <ServicesPreview />
       <Rebuild />
-      {/* <CaseStudies /> */}
+      {/* <Resources /> */}
       {/* <FeaturedWork /> */}
       <SpeakingTeaser />
       <CTABanner />

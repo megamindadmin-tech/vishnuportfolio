@@ -14,7 +14,7 @@ const projects = [
     tag: "BRAND STRATEGY",
     title: "The Cost of Consensus: Rebuilding a Legacy B2B Brand",
     description: "How a 20-year-old firm unlocked 40% higher conversion rates by shedding consensus-driven marketing and re-anchoring their positioning around high-ticket operational authority.",
-    href: "/case-studies/cost-of-consensus",
+    href: "/resources/cost-of-consensus",
     image: "/project-1.png",
   },
   {
@@ -22,7 +22,7 @@ const projects = [
     tag: "DIGITAL TRANSFORMATION",
     title: "Shedding the Legacy: Transitioning to Digital-First",
     description: "A case study on migrating traditional customer-acquisition channels to digital positioning systems without losing brand equity or legacy client relationships.",
-    href: "/case-studies/digital-first",
+    href: "/resources/digital-first",
     image: "/project-1.png",
   },
   {
@@ -30,7 +30,7 @@ const projects = [
     tag: "FOUNDER BRAND",
     title: "The Founder Leverage: Accelerating B2B Deal-Flow",
     description: "How we turned a silent tech founder into a visible industry authority, driving direct consulting inquiries and deal-flow without increasing ad spend.",
-    href: "/case-studies/founder-leverage",
+    href: "/resources/founder-leverage",
     image: "/project-1.png",
   }
 ];
@@ -159,8 +159,8 @@ export default function FeaturedWork() {
 
         {/* Bottom Showcase CTA */}
         <div className="mt-24 text-center">
-          <Button href="/case-studies" variant="secondary" className="  text-[11px] py-4 px-8">
-            View All Case Studies
+          <Button href="/resources" variant="secondary" className="  text-[11px] py-4 px-8">
+            View All Resources
           </Button>
         </div>
 
