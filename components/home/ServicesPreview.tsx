@@ -9,7 +9,7 @@ const services = [
   {
     num: "01",
     title: "Brand Strategy & Positioning",
-    description: "From full brand audits to positioning frameworks and messaging architecture — built from 15+ years of real experience, not templates.",
+    description: "From full brand audits to positioning frameworks and messaging architecture - built from 15+ years of real experience, not templates.",
     ctaHref: "/contact",
     icon: Compass
   },
@@ -23,7 +23,7 @@ const services = [
   {
     num: "03",
     title: "Personal Brand Building for Founders",
-    description: "You are the brand. I help founders show up with clarity, consistency, and authority — across platforms and in every room.",
+    description: "You are the brand. I help founders show up with clarity, consistency, and authority - across platforms and in every room.",
     ctaHref: "/contact",
     icon: UserCircle
   },
@@ -43,12 +43,12 @@ export default function ServicesPreview() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand-red/[0.03] rounded-full blur-[120px] pointer-events-none" />
 
       <div className=" relative z-10">
-        
+
         {/* Section Header */}
         <SectionHeader
           overline="WHAT I DO"
           headline="Build. Position. Scale."
-          subcopy="Services built around one target outcome — moving your business forward with clarity and strategic leverage."
+          subcopy="Services built around one target outcome - moving your business forward with clarity and strategic leverage."
           className="mb-20"
         />
 
@@ -99,7 +99,7 @@ export default function ServicesPreview() {
                     href={service.ctaHref}
                     className="text-[13px] text-brand-white/60 group-hover:text-brand-red font-mono uppercase tracking-widest flex items-center gap-2 whitespace-nowrap transition-colors duration-500"
                   >
-                    Start Conversation 
+                    Start Conversation
                     <ArrowRight size={16} className="-translate-x-2 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500" />
                   </Link>
                 </div>

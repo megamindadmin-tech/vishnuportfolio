@@ -4,7 +4,7 @@ import ContactForm from "@/components/contact/ContactForm";
 import FadeUp from "@/components/animations/FadeUp";
 
 export const metadata: Metadata = {
-  title: "Contact Vishnu Pradeep — Start a Conversation",
+  title: "Contact Vishnu Pradeep - Start a Conversation",
   description: "Get in touch directly with Vishnu Pradeep for branding, marketing strategy, and founder advisory. South India based consulting.",
 };
 
@@ -28,9 +28,9 @@ export default function ContactPage() {
     <>
       <section className="bg-brand-black min-h-screen py-14 md:py-32 px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="flex flex-col lg:flex-row gap-16 lg:gap-24 items-start">
-            
+
             {/* Left Column: Trust Signals */}
             <div className="w-full lg:w-[45%] flex flex-col gap-10">
               <SectionHeader

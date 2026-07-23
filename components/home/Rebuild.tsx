@@ -10,10 +10,10 @@ export default function Rebuild() {
       <div className="absolute bottom-[10%] left-[-15%] w-[40vw] h-[40vw] bg-brand-white/[0.015] rounded-full blur-[130px] pointer-events-none" />
 
       <div className="container mx-auto px-6 lg:px-20 relative z-10">
-        
+
         {/* Row 1: Strategic Intro & Symptoms Callout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start mb-20">
-          
+
           {/* Strategy Left Column */}
           <div className="lg:col-span-7 flex flex-col justify-center">
             <FadeUp delay={0.1}>
@@ -28,7 +28,7 @@ export default function Rebuild() {
                   A rebrand is not about a new logo or a fresh coat of paint. It is about fixing the gap between how your brand shows up and the level of work you are actually doing. That gap costs you the right clients.
                 </p>
                 <p>
-                  I work directly with founders and business owners to identify where the positioning has drifted, clear out what no longer fits, and rebuild a brand that reflects where the business is today — and where it is going.
+                  I work directly with founders and business owners to identify where the positioning has drifted, clear out what no longer fits, and rebuild a brand that reflects where the business is today - and where it is going.
                 </p>
               </div>
             </FadeUp>
@@ -76,9 +76,9 @@ export default function Rebuild() {
               <div className="h-[1px] flex-grow bg-brand-white/[0.06] hidden md:block" />
             </div>
           </FadeUp>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            
+
             {/* Step 1 */}
             <FadeUp delay={0.3} className="h-full">
               <div className="group relative p-8 border border-brand-white/10 bg-brand-card/10 hover:border-brand-red/30 hover:bg-brand-card/30 hover:shadow-[0_8px_30px_rgba(225,49,49,0.02)] transition-all duration-500 flex flex-col justify-between h-full rounded-none">
@@ -89,7 +89,7 @@ export default function Rebuild() {
                   </div>
                   <h3 className="font-display font-medium text-brand-white text-xl  mb-3 tracking-wide">Brand Audit</h3>
                   <p className="font-body font-light text-brand-white/50 text-[16px] leading-relaxed">
-                    I go through every client-facing touchpoint — website, social, pitch decks, collateral — and identify exactly where the messaging is working against you. No assumptions. Just what the brand is actually saying versus what it should be.
+                    I go through every client-facing touchpoint - website, social, pitch decks, collateral - and identify exactly where the messaging is working against you. No assumptions. Just what the brand is actually saying versus what it should be.
                   </p>
                 </div>
               </div>
@@ -105,7 +105,7 @@ export default function Rebuild() {
                   </div>
                   <h3 className="font-display text-brand-white text-xl font-medium mb-3 tracking-wide">Rebuild the Foundation</h3>
                   <p className="font-body text-brand-white/50 text-[14px] leading-relaxed">
-                    New positioning, new visual direction, new narrative. Built from what the business actually does — not from what looked good three years ago. Direct, clean, and built to hold up at every level of the market you are targeting.
+                    New positioning, new visual direction, new narrative. Built from what the business actually does - not from what looked good three years ago. Direct, clean, and built to hold up at every level of the market you are targeting.
                   </p>
                 </div>
               </div>
@@ -121,7 +121,7 @@ export default function Rebuild() {
                   </div>
                   <h3 className="font-display text-brand-white text-xl font-medium mb-3 tracking-wide">Roll Out Across Platforms</h3>
                   <p className="font-body text-brand-white/50 text-[14px] leading-relaxed">
-                    The new brand goes live consistently — website, social profiles, pitch decks, and any other place your clients see you first. One unified story, everywhere it matters.
+                    The new brand goes live consistently - website, social profiles, pitch decks, and any other place your clients see you first. One unified story, everywhere it matters.
                   </p>
                 </div>
               </div>
