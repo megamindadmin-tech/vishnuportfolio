@@ -68,7 +68,7 @@ export default function Rebuild() {
 
         </div>
 
-        {/* Row 2: Process Steps (Horizontal 3-Column Grid) */}
+        {/* Row 2: Process Steps */}
         <div className="border-t border-brand-white/[0.06] pt-12">
           <FadeUp delay={0.25}>
             <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-10">
@@ -77,7 +77,8 @@ export default function Rebuild() {
             </div>
           </FadeUp>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* Desktop 3-Column Card Grid (hidden on mobile, visible on tablet/desktop) */}
+          <div className="hidden md:grid md:grid-cols-3 gap-8">
 
             {/* Step 1 */}
             <FadeUp delay={0.3} className="h-full">
@@ -87,7 +88,7 @@ export default function Rebuild() {
                     <span className="font-mono text-brand-red text-sm font-semibold tracking-widest uppercase">Phase 01</span>
                     <span className="font-mono text-brand-white/20 text-[10px] uppercase tracking-wider">Audit</span>
                   </div>
-                  <h3 className="font-display font-medium text-brand-white text-xl  mb-3 tracking-wide">Brand Audit</h3>
+                  <h3 className="font-display font-medium text-brand-white text-xl mb-3 tracking-wide">Brand Audit</h3>
                   <p className="font-body font-light text-brand-white/50 text-[16px] leading-relaxed">
                     I go through every client-facing touchpoint - website, social, pitch decks, collateral - and identify exactly where the messaging is working against you. No assumptions. Just what the brand is actually saying versus what it should be.
                   </p>
@@ -105,7 +106,7 @@ export default function Rebuild() {
                   </div>
                   <h3 className="font-display text-brand-white text-xl font-medium mb-3 tracking-wide">Rebuild the Foundation</h3>
                   <p className="font-body text-brand-white/50 text-[14px] leading-relaxed">
-                    New positioning, new visual direction, new narrative. Built from what the business actually does - not from what looked good three years ago. Direct, clean, and built to hold up at every level of the market you are targeting.
+                    New positioning, new visual direction, new narrative context. Built from what the business actually does - not from what looked good three years ago. Direct, clean, and built to hold up at every level of the market you are targeting.
                   </p>
                 </div>
               </div>
@@ -128,16 +129,49 @@ export default function Rebuild() {
             </FadeUp>
 
           </div>
-        </div>
 
-        {/* Row 3: CTA Button */}
-        {/* <div className="mt-16 text-center">
-          <FadeUp delay={0.6}>
-            <a target="_blank" href="https://brand-audit-ten.vercel.app/"  className="border border-brand-white/30 text-brand-white hover:bg-brand-white hover:text-brand-black px-10 py-4 transition-all duration-200"  >
-              Audit Your Brand
-            </a>
-          </FadeUp>
-        </div> */}
+          {/* Mobile Roadmap vertical list layout (hidden on desktop, visible on mobile) */}
+          <div className="block md:hidden space-y-8 mt-6">
+            
+            {/* Step 1 */}
+            <div className="border-b border-brand-white/10 pb-6 last:border-b-0">
+              <div className="flex items-center justify-between mb-2">
+                <span className="font-mono text-brand-red text-[11px] uppercase tracking-widest font-semibold">Phase 01</span>
+                <span className="font-mono text-brand-white/30 text-[9px] uppercase tracking-wider">Audit</span>
+              </div>
+              <h4 className="font-display font-medium text-brand-white text-lg mb-2">Brand Audit</h4>
+              <p className="font-body font-light text-brand-white/50 text-[14px] leading-relaxed">
+                I go through every client-facing touchpoint - website, social, pitch decks, collateral - and identify exactly where the messaging is working against you. No assumptions. Just what the brand is actually saying versus what it should be.
+              </p>
+            </div>
+
+            {/* Step 2 */}
+            <div className="border-b border-brand-white/10 pb-6 last:border-b-0">
+              <div className="flex items-center justify-between mb-2">
+                <span className="font-mono text-brand-red text-[11px] uppercase tracking-widest font-semibold">Phase 02</span>
+                <span className="font-mono text-brand-white/30 text-[9px] uppercase tracking-wider">Reconstruct</span>
+              </div>
+              <h4 className="font-display font-medium text-brand-white text-lg mb-2">Rebuild the Foundation</h4>
+              <p className="font-body font-light text-brand-white/50 text-[14px] leading-relaxed">
+                New positioning, new visual direction, new narrative context. Built from what the business actually does - not from what looked good three years ago. Direct, clean, and built to hold up at every level of the market you are targeting.
+              </p>
+            </div>
+
+            {/* Step 3 */}
+            <div className="border-b border-brand-white/10 pb-6 last:border-b-0">
+              <div className="flex items-center justify-between mb-2">
+                <span className="font-mono text-brand-red text-[11px] uppercase tracking-widest font-semibold">Phase 03</span>
+                <span className="font-mono text-brand-white/30 text-[9px] uppercase tracking-wider">Deployment</span>
+              </div>
+              <h4 className="font-display font-medium text-brand-white text-lg mb-2">Roll Out Across Platforms</h4>
+              <p className="font-body font-light text-brand-white/50 text-[14px] leading-relaxed">
+                The new brand goes live consistently - website, social profiles, pitch decks, and any other place your clients see you first. One unified story, everywhere it matters.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
 
       </div>
     </section>

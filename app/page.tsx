@@ -1,5 +1,6 @@
 import NewHero from "@/components/home/NewHero";
 import About from "@/components/home/About";
+import MyBrands from "@/components/home/MyBrands";
 import BrandValues from "@/components/home/BrandValues";
 import ServicesPreview from "@/components/home/ServicesPreview";
 import Rebuild from "@/components/home/Rebuild";
@@ -13,6 +14,7 @@ export default function Home() {
     <>
       <NewHero />
       <About />
+      <MyBrands />
       <BrandValues />
       <ServicesPreview />
       <Rebuild />
