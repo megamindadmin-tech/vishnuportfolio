@@ -182,7 +182,7 @@ export default function Hero() {
           transition={{ duration: 0.65, delay: 0.18, ease: [0.16, 1, 0.3, 1] }}
           className="font-mono text-brand-red uppercase tracking-widest text-[11px] block font-semibold select-none"
         >
-          MARKETER & CREATIVE STRATEGIST — SOUTH INDIA
+          MARKETER & CREATIVE STRATEGIST - SOUTH INDIA
         </motion.span>
       </div>
 

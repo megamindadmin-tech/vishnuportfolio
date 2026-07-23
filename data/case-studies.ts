@@ -10,7 +10,7 @@ export const caseStudiesData = [
     image: "/project-1.png",
     content: `
       ## The Challenge
-      For 20 years, this legacy B2B firm grew through referrals and strong founder networks. But as the market modernized, their growth plateaued. Their marketing was built on consensus—trying to appeal to every possible stakeholder with safe, generic messaging. As a result, they looked exactly like their cheaper competitors, making it impossible to justify their premium pricing to new prospects who didn't already know them.
+      For 20 years, this legacy B2B firm grew through referrals and strong founder networks. But as the market modernized, their growth plateaued. Their marketing was built on consensus-trying to appeal to every possible stakeholder with safe, generic messaging. As a result, they looked exactly like their cheaper competitors, making it impossible to justify their premium pricing to new prospects who didn't already know them.
 
       ## The Strategy
       We stripped away the generic corporate jargon and re-anchored their positioning around their true differentiator: **high-ticket operational authority**. We stopped trying to appeal to mid-level managers and focused the messaging entirely on the C-suite decision-makers who actually cared about operational risk mitigation.

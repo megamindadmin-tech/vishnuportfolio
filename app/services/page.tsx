@@ -6,7 +6,7 @@ import Button from "@/components/ui/Button";
 const services = [
   {
     title: "Brand Strategy & Positioning",
-    description: "From full brand audits to positioning frameworks and messaging architecture — built from 15+ years of real experience, not templates."
+    description: "From full brand audits to positioning frameworks and messaging architecture - built from 15+ years of real experience, not templates."
   },
   {
     title: "Marketing & Campaign Strategy",
@@ -14,7 +14,7 @@ const services = [
   },
   {
     title: "Personal Brand Building for Founders",
-    description: "You are the brand. I help founders show up with clarity, consistency, and authority — across platforms and in every room."
+    description: "You are the brand. I help founders show up with clarity, consistency, and authority - across platforms and in every room."
   },
   {
     title: "Digital Transformation Consulting",
@@ -64,7 +64,7 @@ export default function ServicesPage() {
                 </p>
                 <div className="mt-6">
                   <Button href="/contact" variant="ghost" className="text-[13px] text-brand-red hover:underline !px-0">
-                    Learn More 
+                    Learn More
                   </Button>
                 </div>
               </div>
@@ -100,7 +100,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <CTABanner 
+      <CTABanner
         headline="Let's talk about your brand."
         subcopy="Fill in the form and I'll get back to you within 48 hours."
         buttonText="Start a Conversation"

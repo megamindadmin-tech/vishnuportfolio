@@ -7,7 +7,7 @@ import { Check } from "lucide-react";
 const topics = [
   {
     title: "Brand Strategy & Positioning for Growth",
-    description: "Why most brands fail to scale — and the positioning moves that actually work. Built from real agency and client experience."
+    description: "Why most brands fail to scale - and the positioning moves that actually work. Built from real agency and client experience."
   },
   {
     title: "Why Most Marketing Doesn't Build Brands",
@@ -19,7 +19,7 @@ const topics = [
   },
   {
     title: "The Founder's Brand: Show Up or Be Forgotten",
-    description: "Why your personal brand is your most underleveraged business asset — and how to build it with intent."
+    description: "Why your personal brand is your most underleveraged business asset - and how to build it with intent."
   }
 ];
 
@@ -110,7 +110,7 @@ export default function SpeakingPage() {
                       type="text"
                       className="w-full bg-brand-card border border-brand-white/10 py-3 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200"
                       value={formState.fullName}
-                      onChange={e => setFormState({...formState, fullName: e.target.value})}
+                      onChange={e => setFormState({ ...formState, fullName: e.target.value })}
                     />
                   </div>
                   <div>
@@ -122,7 +122,7 @@ export default function SpeakingPage() {
                       type="email"
                       className="w-full bg-brand-card border border-brand-white/10 py-3 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200"
                       value={formState.email}
-                      onChange={e => setFormState({...formState, email: e.target.value})}
+                      onChange={e => setFormState({ ...formState, email: e.target.value })}
                     />
                   </div>
                 </div>
@@ -137,7 +137,7 @@ export default function SpeakingPage() {
                       type="text"
                       className="w-full bg-brand-card border border-brand-white/10 py-3 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200"
                       value={formState.organization}
-                      onChange={e => setFormState({...formState, organization: e.target.value})}
+                      onChange={e => setFormState({ ...formState, organization: e.target.value })}
                     />
                   </div>
                   <div>
@@ -149,7 +149,7 @@ export default function SpeakingPage() {
                       type="text"
                       className="w-full bg-brand-card border border-brand-white/10 py-3 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200"
                       value={formState.eventName}
-                      onChange={e => setFormState({...formState, eventName: e.target.value})}
+                      onChange={e => setFormState({ ...formState, eventName: e.target.value })}
                     />
                   </div>
                 </div>
@@ -164,7 +164,7 @@ export default function SpeakingPage() {
                       type="date"
                       className="w-full bg-brand-card border border-brand-white/10 py-3 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200"
                       value={formState.eventDate}
-                      onChange={e => setFormState({...formState, eventDate: e.target.value})}
+                      onChange={e => setFormState({ ...formState, eventDate: e.target.value })}
                     />
                   </div>
                   <div>
@@ -174,7 +174,7 @@ export default function SpeakingPage() {
                     <select
                       className="w-full bg-brand-card border border-brand-white/10 py-3 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200 appearance-none"
                       value={formState.typeOfTalk}
-                      onChange={e => setFormState({...formState, typeOfTalk: e.target.value})}
+                      onChange={e => setFormState({ ...formState, typeOfTalk: e.target.value })}
                     >
                       <option>Keynote</option>
                       <option>Panel</option>
@@ -193,7 +193,7 @@ export default function SpeakingPage() {
                     rows={4}
                     className="w-full bg-brand-card border border-brand-white/10 py-3 px-4 text-brand-white font-body text-[15px] rounded-none focus:border-brand-red focus:outline-none transition-colors duration-200 resize-none"
                     value={formState.message}
-                    onChange={e => setFormState({...formState, message: e.target.value})}
+                    onChange={e => setFormState({ ...formState, message: e.target.value })}
                   />
                 </div>
 
@@ -201,7 +201,7 @@ export default function SpeakingPage() {
                   type="submit"
                   className="w-full bg-brand-red text-brand-white font-body font-medium text-[15px] py-4 mt-2 hover:bg-brand-red-hv transition-colors duration-200 rounded-none"
                 >
-                  Send Inquiry 
+                  Send Inquiry
                 </button>
               </form>
             </FadeUp>

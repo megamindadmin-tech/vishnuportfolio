@@ -1,4 +1,4 @@
-# CLAUDE.md — Vishnu Pradeep Personal Brand Website
+# CLAUDE.md - Vishnu Pradeep Personal Brand Website
  
 This file is the single source of truth for Claude (or any AI assistant) working
 on this codebase. Read this before touching anything.
@@ -7,12 +7,12 @@ on this codebase. Read this before touching anything.
  
 ## What This Project Is
  
-A personal brand website for **Vishnu Pradeep** — Marketer & Creative Strategist.
+A personal brand website for **Vishnu Pradeep** - Marketer & Creative Strategist.
 Built with **Next.js 14 (App Router)** and **Tailwind CSS**.
  
 **One goal**: get serious founders and business leaders to fill in the contact form
-and start a consulting inquiry. Every decision — design, copy, layout, CTA placement
-— must serve that goal.
+and start a consulting inquiry. Every decision - design, copy, layout, CTA placement
+- must serve that goal.
  
 ---
  
@@ -35,11 +35,11 @@ Two custom skills live in `/skills/`. Always read them before building:
 |---|---|
 | Framework | Next.js 14, App Router, TypeScript strict |
 | Styling | Tailwind CSS + theme extension |
-| Animation | Framer Motion (minimal — see skill) |
+| Animation | Framer Motion (minimal - see skill) |
 | Fonts | next/font/google (Libre Caslon Text, Open Sans, DM Mono) |
 | Icons | lucide-react |
 | Images | next/image, placeholder="blur" |
-| Forms | Controlled React state (useState) — no form library |
+| Forms | Controlled React state (useState) - no form library |
 | Form backend | /app/api/contact/route.ts using Resend |
 | SEO | generateMetadata() per page + Open Graph |
  
@@ -49,17 +49,17 @@ Two custom skills live in `/skills/`. Always read them before building:
  
 | Route | File | Purpose |
 |---|---|---|
-| `/` | app/page.tsx | Home — hero, about, values, services preview, work, speaking teaser, CTA |
+| `/` | app/page.tsx | Home - hero, about, values, services preview, work, speaking teaser, CTA |
 | `/services` | app/services/page.tsx | 4 services, who it's for, CTA |
 | `/portfolio` | app/portfolio/page.tsx | 4 featured projects, alternating layout |
 | `/speaking` | app/speaking/page.tsx | 4 topics + speaking inquiry form |
-| `/contact` | app/contact/page.tsx | Primary conversion page — contact form |
+| `/contact` | app/contact/page.tsx | Primary conversion page - contact form |
  
 No blog. No case study detail pages. No CMS. Keep it lean.
  
 ---
  
-## Design System — Quick Reference
+## Design System - Quick Reference
  
 ### Colors (memorise these, nothing else exists)
 ```
@@ -78,14 +78,14 @@ font-mono     → DM Mono           → overlines, tags, labels (UPPERCASE, trac
 ```
  
 ### Hard Rules
-1. **No border-radius** — every corner is sharp. `rounded-none` is global default.
-2. **No colors outside the palette** — not even Tailwind's default grays
-3. **No Lorem Ipsum** — copy must sound like a senior brand strategist
-4. **No centered body text** — left-align always; center only in hero sections
-5. **No external UI libraries** — Tailwind only, no shadcn/MUI/Chakra
-6. **No stock photography** — image areas use `bg-brand-card` placeholders
-7. **No heavy animations** — subtle fade-up reveals only (see FadeUp component)
-8. **No inline styles** — Tailwind classes only (exception: `clamp()` for fluid type)
+1. **No border-radius** - every corner is sharp. `rounded-none` is global default.
+2. **No colors outside the palette** - not even Tailwind's default grays
+3. **No Lorem Ipsum** - copy must sound like a senior brand strategist
+4. **No centered body text** - left-align always; center only in hero sections
+5. **No external UI libraries** - Tailwind only, no shadcn/MUI/Chakra
+6. **No stock photography** - image areas use `bg-brand-card` placeholders
+7. **No heavy animations** - subtle fade-up reveals only (see FadeUp component)
+8. **No inline styles** - Tailwind classes only (exception: `clamp()` for fluid type)
 ---
  
 ## Component Conventions
@@ -115,7 +115,7 @@ font-mono     → DM Mono           → overlines, tags, labels (UPPERCASE, trac
  
 ---
  
-## Copy Voice — Brand Rules
+## Copy Voice - Brand Rules
  
 Every word on this site must sound like Vishnu Pradeep wrote it.
  
@@ -161,13 +161,13 @@ Follow this order within className strings:
 ## Common Tasks
  
 ### Add a new section to a page
-1. Read `skills/dark-ui-components/SKILL.md` — find the closest pattern
+1. Read `skills/dark-ui-components/SKILL.md` - find the closest pattern
 2. Create component in `/components/[page]/SectionName.tsx`
 3. Import and place in page.tsx
 4. Wrap content in `<FadeUp>` for scroll reveal
 5. Ensure copy sounds like Vishnu, not a template
 ### Update copy
-- Never make it generic — keep it direct, practitioner-led, outcome-focused
+- Never make it generic - keep it direct, practitioner-led, outcome-focused
 - Check: does this sentence connect to a business result for the reader?
 ### Add a new page
 - Create `/app/[page]/page.tsx`
@@ -186,7 +186,7 @@ Follow this order within className strings:
 A page is done when:
 - [ ] All Tailwind classes use brand tokens (brand-black, brand-red, etc.)
 - [ ] No border-radius on any element (except lucide icons if needed)
-- [ ] FadeUp is on every section (not the hero — that uses entrance animation)
+- [ ] FadeUp is on every section (not the hero - that uses entrance animation)
 - [ ] generateMetadata() is exported
 - [ ] Mobile layout is tested (stacked, readable, tap targets ≥ 44px)
 - [ ] Copy sounds like Vishnu, not a generic template
