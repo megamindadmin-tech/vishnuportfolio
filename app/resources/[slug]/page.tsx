@@ -3,18 +3,18 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import FadeUp from "@/components/animations/FadeUp";
-import { caseStudiesData } from "@/data/case-studies";
+import { resourcesData } from "@/data/resources";
 import CTABanner from "@/components/ui/CTABanner";
 
 // Force dynamic or static params if needed, but default is fine here
 export function generateStaticParams() {
-  return caseStudiesData.map((study) => ({
+  return resourcesData.map((study) => ({
     slug: study.slug,
   }));
 }
 
-export default function CaseStudyDetail({ params }: { params: { slug: string } }) {
-  const study = caseStudiesData.find(s => s.slug === params.slug);
+export default function ResourceDetail({ params }: { params: { slug: string } }) {
+  const study = resourcesData.find(s => s.slug === params.slug);
 
   if (!study) {
     notFound();
@@ -43,7 +43,7 @@ export default function CaseStudyDetail({ params }: { params: { slug: string } }
         <div className="container mx-auto px-6 lg:px-20 max-w-5xl">
           <FadeUp>
             <Link 
-              href="/case-studies" 
+              href="/resources" 
               className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-brand-white/40 hover:text-brand-white transition-colors mb-12 group"
             >
               <ArrowLeft size={14} className="group-hover:-translate-x-1 transition-transform" />
